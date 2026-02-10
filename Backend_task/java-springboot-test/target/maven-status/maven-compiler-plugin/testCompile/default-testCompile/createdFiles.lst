@@ -1,0 +1,3 @@
+com\example\controller\AuthControllerTest.class
+com\example\config\TestSecurityConfig.class
+com\example\integration\AuthIntegrationTest.class
